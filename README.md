@@ -1,8 +1,8 @@
 # Flux
 
-Internal task & project management for one organisation — a lightweight, self-hosted "Jira for one org." Projects, tasks with subtasks and labels, a drag-and-drop Kanban board, backlog with filters, rich-text comments, R2 file attachments, invite-only onboarding, per-project roles, and an admin area with a full audit trail.
+Open-source task & project management that any team can self-host — a lightweight "Jira for your own org," running on your own server, database and storage. Projects, tasks with subtasks and labels, a drag-and-drop Kanban board, backlog with filters, rich-text comments, R2 file attachments, invite-only onboarding, per-project roles, and an admin area with a full audit trail.
 
-Part of the Foodverse / ICCA digital ecosystem — canonical domain `flux.foodverse.io`.
+Built by Siddharth Nandi ([@sidxorigins](https://github.com/sidxorigins)); one live deployment runs at `flux.foodverse.io`. Released under the [MIT License](LICENSE).
 
 ## Stack
 

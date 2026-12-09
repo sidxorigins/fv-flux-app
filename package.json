@@ -1,6 +1,7 @@
 {
   "name": "flux-app",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "predev": "node scripts/gen-api-docs.mjs",
